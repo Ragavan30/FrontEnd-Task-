@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* NAVBAR */
+    header {
+      background: #1e3a8a;
+      padding: 1rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1rem;
+    }
+
+    /* HERO */
+    .hero {
+      background: #2563eb;
+      color: white;
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+
+    .hero button {
+      margin-top: 1rem;
+      padding: 0.7rem 1.5rem;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* FEATURES */
+    .features {
+      padding: 3rem 1rem;
+      background: #f1f5f9;
+    }
+
+    .features h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .feature-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .feature {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 6px;
+      transition: transform 0.3s;
+    }
+
+    .feature:hover {
+      transform: translateY(-5px);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* TABLET */
+    @media (min-width: 768px) {
+      .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* DESKTOP */
+    @media (min-width: 1024px) {
+      .feature-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav>
+      <h2>MyLanding</h2>
+      <div>
+        <a href="#hero">Home</a>
+        <a href="#features">Features</a>
+        <a href="#footer">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <h1>Responsive Landing Page</h1>
+    <p>Built using HTML, CSS, and JavaScript</p>
+    <button onclick="goToFeatures()">Explore Features</button>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <h2>Features</h2>
+
+    <div class="feature-container">
+      <div class="feature">
+        <h3>Responsive Design</h3>
+        <p>Works on mobile, tablet, and desktop screens.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Semantic HTML</h3>
+        <p>Improves accessibility and SEO.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Smooth Scrolling</h3>
+        <p>JavaScript-powered navigation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <p>© 2025 MyLanding</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function goToFeatures() {
+      document.getElementById("features").scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+  </script>
+
+</body>
+</html>
